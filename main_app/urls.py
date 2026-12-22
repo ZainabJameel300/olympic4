@@ -7,6 +7,6 @@ urlpatterns = [
     path('/zaids/', views.all_zaids),
     path('/zaids/create/', views.zaid_create),
     path('/zaids/<int:id>/', views.ZaidDetailView.as_view()),
-    path('/zaids/<int:id>/edit/', views.ZaidUpdateView),
-    path('/zaids/<int:id>/delete/', views.ZaidDeleteView),
+    path('/zaids/<int:id>/edit/', views.ZaidUpdateView.as_view()),
+    path('/zaids/<int:id>/delete/', views.ZaidDeleteView.as_view()),
 ]
